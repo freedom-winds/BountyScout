@@ -9,6 +9,15 @@ from datetime import datetime, timezone
 STATE_FILE = "seen_bounties.json"
 MAX_COMMENTS = 25 # Filter out overcrowded threads
 
+def pluralize_opportunity(count, capitalize=False):
+    """Return the correctly pluralized word for the given count."""
+    word = "opportunity" if count == 1 else "opportunities"
+    return word.capitalize() if capitalize else word
+
+def build_issue_title(count):
+    """Build the GitHub issue title for a batch of new opportunities."""
+    return f"🎯 Bounty Alert: {count} New {pluralize_opportunity(count, capitalize=True)} found"
+
 # GitHub search queries for active bounty opportunities
 SEARCH_QUERIES = [
     'is:issue is:open bounty in:title,body sort:updated-desc',
@@ -187,7 +196,7 @@ def main():
     # 1. Telegram / Discord Message Format (Markdown)
     notif_lines = [
         f"🎯 *New Bounty Alert* ({now_str})",
-        f"Found {len(new_bounties)} new opportunity{'ies' if len(new_bounties) > 1 else ''}:\n"
+        f"Found {len(new_bounties)} new {pluralize_opportunity(len(new_bounties))}:\n"
     ]
     for idx, b in enumerate(new_bounties, start=1):
         notif_lines.append(f"{idx}. *{b['title']}*")
@@ -211,7 +220,7 @@ def main():
 
     # Method C: GitHub Issue (Built-in, zero configuration)
     if github_token and repo_fullname:
-        issue_title = f"🎯 Bounty Alert: {len(new_bounties)} New Opportunity{'ies' if len(new_bounties) > 1 else ''} found"
+        issue_title = build_issue_title(len(new_bounties))
         issue_body = (
             f"### Active Bounty Scan Results\n\n"
             f"**Scan Time:** {now_str}\n\n"
