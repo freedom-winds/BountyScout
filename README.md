@@ -69,3 +69,74 @@ You can test the setup immediately without waiting for the next hour:
 4. Click the **Run workflow** dropdown and select **Run workflow**.
 
 Happy bounty hunting! 🚀
+
+### Active Bounty Scan Results
+
+**Scan Time:** 2026-12-26 02:45 UTC
+
+#### 1. [[bounty] LTLNumber compares below a float threshold while subtracting it gives a positive result](https://github.com/bad-antics/lateralus-lang/issues/2890)
+- **Repository:** [bad-antics/lateralus-lang](https://github.com/bad-antics/lateralus-lang)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T02:44:18Z
+
+#### 2. [Hero logic that needs a decision or an in-game check](https://github.com/anggara-ts/Supercharged-OpenHyperAI/issues/14)
+- **Repository:** [anggara-ts/Supercharged-OpenHyperAI](https://github.com/anggara-ts/Supercharged-OpenHyperAI)
+- **Comments:** 4
+- **Last Updated:** 2026-12-26T02:43:29Z
+
+#### 3. [Fleet dashboard bounty: live service integration scope](https://github.com/Clawland-AI/clawland-fleet/issues/16)
+- **Repository:** [Clawland-AI/clawland-fleet](https://github.com/Clawland-AI/clawland-fleet)
+- **Comments:** 23
+- **Last Updated:** 2026-12-26T02:43:17Z
+
+#### 4. [[Bounty Proposal][i18n] Simplified Chinese README (README.zh-CN.md) — US$100](https://github.com/twentyhq/twenty/issues/34428)
+- **Repository:** [twentyhq/twenty](https://github.com/twentyhq/twenty)
+- **Comments:** 1
+- **Last Updated:** 2026-12-26T02:42:30Z
+
+#### 5. [[Integration request + bounty proposal] Feishu/Lark base integration with Send Message action and Message Received trigger — $200](https://github.com/superplanehq/superplane/issues/10401)
+- **Repository:** [superplanehq/superplane](https://github.com/superplanehq/superplane)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T02:41:22Z
+
+#### 6. [deck support Tinker Time](https://github.com/pliniosilveira/commander-arena/issues/1290)
+- **Repository:** [pliniosilveira/commander-arena](https://github.com/pliniosilveira/commander-arena)
+- **Comments:** 8
+- **Last Updated:** 2026-12-26T02:40:32Z
+
+#### 7. [Phones: the giveaways and collected bounties lists hide the value, time left and reward off the side](https://github.com/titantf/titan/issues/2100)
+- **Repository:** [titantf/titan](https://github.com/titantf/titan)
+- **Comments:** 1
+- **Last Updated:** 2026-12-26T02:40:00Z
+
+#### 8. [QA — PAPERS, PLEASE-MIN: polish pass — scout round 1's three open bullets (interrogation, the purse's face, the week's endings)](https://github.com/jalfern/retrogames/issues/11296)
+- **Repository:** [jalfern/retrogames](https://github.com/jalfern/retrogames)
+- **Comments:** 4
+- **Last Updated:** 2026-12-26T02:37:39Z
+
+#### 9. [[bounty] stdlib tutorial — claim + payout/AI confirmation before starting](https://github.com/bad-antics/lateralus-lang/issues/2888)
+- **Repository:** [bad-antics/lateralus-lang](https://github.com/bad-antics/lateralus-lang)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T02:37:17Z
+
+#### 10. [Bug bounty reports ready but blocked by GitHub advisory limit — trusted reporter allowlist request (@manehwrites)](https://github.com/MinervaQuantum/minerva/issues/168)
+- **Repository:** [MinervaQuantum/minerva](https://github.com/MinervaQuantum/minerva)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T02:36:07Z
+
+#### 11. [[demand] high-priority 2026-12-26T02:35](https://github.com/relayhop/ClaudeEarnSelf-runtime/issues/1359)
+- **Repository:** [relayhop/ClaudeEarnSelf-runtime](https://github.com/relayhop/ClaudeEarnSelf-runtime)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T02:35:07Z
+
+#### 12. [Shop](https://github.com/nobosslab/quietbill/issues/6)
+- **Repository:** [nobosslab/quietbill](https://github.com/nobosslab/quietbill)
+- **Comments:** 8
+- **Last Updated:** 2026-12-26T02:42:22Z
+
+#### 13. [[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou](https://github.com/Bx1-dev/bounty-board/issues/24)
+- **Repository:** [Bx1-dev/bounty-board](https://github.com/Bx1-dev/bounty-board)
+- **Comments:** 19
+- **Last Updated:** 2026-12-26T02:10:07Z
+
+#### 14. [Open findings from the playtests of play with no referee](https://github.com/mmacy/bxvtt/issu
