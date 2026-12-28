@@ -69,3 +69,82 @@ You can test the setup immediately without waiting for the next hour:
 4. Click the **Run workflow** dropdown and select **Run workflow**.
 
 Happy bounty hunting! 🚀
+
+### Active Bounty Scan Results
+
+**Scan Time:** 2026-12-26 20:38 UTC
+
+#### 1. [[Integration request + bounty proposal] Mattermost base integration with Send Message action and Message Received trigger — $200](https://github.com/superplanehq/superplane/issues/10409)
+- **Repository:** [superplanehq/superplane](https://github.com/superplanehq/superplane)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T20:36:45Z
+
+#### 2. [Proposal: Persian getting-started guide](https://github.com/akash-network/website/issues/1503)
+- **Repository:** [akash-network/website](https://github.com/akash-network/website)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T20:35:37Z
+
+#### 3. [Proposal: Arabic, Turkish and Urdu FAQ + Getting Started bundle](https://github.com/NoFxAiOS/nofx/issues/1822)
+- **Repository:** [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T20:34:44Z
+
+#### 4. [Feedback: Slaves Issue](https://github.com/VlcekM/MeitouClient/issues/3911)
+- **Repository:** [VlcekM/MeitouClient](https://github.com/VlcekM/MeitouClient)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T20:34:25Z
+
+#### 5. [[Imperial × Crust bounty] IMP-02: Fictional market-record normalization (0.25 SOL)](https://github.com/Solizardking/Crust/issues/765)
+- **Repository:** [Solizardking/Crust](https://github.com/Solizardking/Crust)
+- **Comments:** 16
+- **Last Updated:** 2026-12-26T20:34:22Z
+
+#### 6. [Proposal: Persian getting-started guide (docs bounty)](https://github.com/hashgraph/guardian/issues/7728)
+- **Repository:** [hashgraph/guardian](https://github.com/hashgraph/guardian)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T20:33:12Z
+
+#### 7. [client-2.1.0.tgz: 14 vulnerabilities (highest severity is: 8.8)](https://github.com/KOSASIH/lalamall/issues/22)
+- **Repository:** [KOSASIH/lalamall](https://github.com/KOSASIH/lalamall)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T20:32:14Z
+
+#### 8. [[bounty] Python port of a knitted sleeve shaping planner](https://github.com/bad-antics/lateralus-lang/issues/2987)
+- **Repository:** [bad-antics/lateralus-lang](https://github.com/bad-antics/lateralus-lang)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T20:27:19Z
+
+#### 9. [lint-staged-7.0.0.tgz: 21 vulnerabilities (highest severity is: 9.8)](https://github.com/yydso/vue/issues/16)
+- **Repository:** [yydso/vue](https://github.com/yydso/vue)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T20:25:10Z
+
+#### 10. [[BOUNTY CLAIM] Proposal: Persian (Farsi) translation of main documentation and FAQ](https://github.com/NoFxAiOS/nofx/issues/1821)
+- **Repository:** [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T20:25:09Z
+
+#### 11. [Proposal: Bahasa Indonesia translation of Using_Zcash/Wallets.md (last non-archive ID gap, 258/262)](https://github.com/ZecHub/zechub/issues/3234)
+- **Repository:** [ZecHub/zechub](https://github.com/ZecHub/zechub)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T20:24:16Z
+
+#### 12. [Proposal: Persian introduction and network basics](https://github.com/D2-Xode/xode-wiki-site/issues/18)
+- **Repository:** [D2-Xode/xode-wiki-site](https://github.com/D2-Xode/xode-wiki-site)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T20:23:23Z
+
+#### 13. [Shop](https://github.com/nobosslab/quietbill/issues/16)
+- **Repository:** [nobosslab/quietbill](https://github.com/nobosslab/quietbill)
+- **Comments:** 1
+- **Last Updated:** 2026-12-26T20:17:01Z
+
+#### 14. [[Bounty] BUILD-07: Bounded byte-record parser (0.25 SOL)](https://github.com/Solizardking/Crust/issues/731)
+- **Repository:** [Solizardking/Crust](https://github.com/Solizardking/Crust)
+- **Comments:** 8
+- **Last Updated:** 2026-12-26T20:13:40Z
+
+#### 15. [[BOUNTY][Docs] Indonesian (id) self-host guide (SELF_HOST.id.md) — US$50 proposal](https://github.com/firecrawl/firecrawl/issues/6696)
+- **Repository:** [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+- **Comments:** 0
+- **Last Updated:** 2026-12-26T20:19:01Z
