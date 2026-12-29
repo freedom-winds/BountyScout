@@ -17,6 +17,17 @@ SEARCH_QUERIES = [
     'is:issue is:open "Opire" bounty sort:updated-desc',
 ]
 
+
+def pluralize_opportunity(count):
+    """Return the correctly inflected English word for the given count."""
+    return "opportunity" if count == 1 else "opportunities"
+
+
+def build_alert_title(count):
+    """Build the native GitHub issue title for an alert about `count` new bounties."""
+    return f"🎯 Bounty Alert: {count} New {pluralize_opportunity(count).capitalize()} found"
+
+
 def load_seen_bounties():
     """Load previously seen bounty URLs from the state file."""
     if os.path.exists(STATE_FILE):
@@ -77,6 +88,14 @@ def is_clean_candidate(item):
         "blog post", "article writing", "tutorial proposal", "content creator"
     ]
     if any(term in title or term in body for term in blocklist):
+        return False
+
+    # 5. Skip self-referential BountyScout alert issues (e.g. alerts opened by
+    #    forks of this scanner) so we never report our own notification noise.
+    if re.match(r"^(?:🎯\s*)?bounty alert\b", title):
+        return False
+    labels = [lbl.get("name") for lbl in (item.get("labels") or []) if isinstance(lbl, dict)]
+    if "bounty-alert" in labels:
         return False
         
     return True
@@ -187,7 +206,7 @@ def main():
     # 1. Telegram / Discord Message Format (Markdown)
     notif_lines = [
         f"🎯 *New Bounty Alert* ({now_str})",
-        f"Found {len(new_bounties)} new opportunity{'ies' if len(new_bounties) > 1 else ''}:\n"
+        f"Found {len(new_bounties)} new {pluralize_opportunity(len(new_bounties))}:\n"
     ]
     for idx, b in enumerate(new_bounties, start=1):
         notif_lines.append(f"{idx}. *{b['title']}*")
@@ -211,7 +230,7 @@ def main():
 
     # Method C: GitHub Issue (Built-in, zero configuration)
     if github_token and repo_fullname:
-        issue_title = f"🎯 Bounty Alert: {len(new_bounties)} New Opportunity{'ies' if len(new_bounties) > 1 else ''} found"
+        issue_title = build_alert_title(len(new_bounties))
         issue_body = (
             f"### Active Bounty Scan Results\n\n"
             f"**Scan Time:** {now_str}\n\n"
